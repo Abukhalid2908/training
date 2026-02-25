@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #e6f3f3; /* Matches the screenshot background */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #333;
+}
+
+.input-field {
+  @apply w-full p-2 border border-gray-300 rounded mt-1 focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white;
+}
+
+.label {
+  @apply block text-sm font-medium text-gray-700 mt-4 mb-1;
+}
+
+.radio-group {
+  @apply flex flex-col space-y-2 mt-2;
+}
+
+.radio-item {
+  @apply flex items-center space-x-2;
+}

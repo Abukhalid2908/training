@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /training/
+
+    # Don't rewrite requests for real files or directories
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Don't rewrite API or uploads requests
+    RewriteCond %{REQUEST_URI} !^/training/api/
+    RewriteCond %{REQUEST_URI} !^/training/uploads/
+
+    # Redirect everything else to index.html for React Router
+    RewriteRule . index.html [L]
+</IfModule>

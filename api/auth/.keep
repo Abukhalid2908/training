@@ -1,0 +1,4 @@
+<?php
+// Just a placeholder or we can simply require the main config with ../config.php
+// But let's keep the structure clean.
+?>
